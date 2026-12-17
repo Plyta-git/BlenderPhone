@@ -1,0 +1,11 @@
+node_modules/
+.local/
+dist/
+*.blend*
+*.glb
+*.gltf
+*.log
+__pycache__/
+.env*
+playwright-report/
+test-results/

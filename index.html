@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151521">
+  <meta name="description" content="Gra imprezowa dla artystów 3D. Modeluj na czas, podawaj prace dalej i oglądaj finał w 3D. Siedem trybów, do ośmiu osób.">
+  <title>BlenderPhone · Gra imprezowa 3D</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="./mark.svg" alt="" width="38" height="38">BlenderPhone</div>
+    <nav>
+      <button class="flat" id="help" aria-label="Jak grać?"></button>
+      <button id="addon"></button>
+      <button id="exit" hidden aria-label="Wyjdź z pokoju" title="Wyjdź z pokoju"></button>
+    </nav>
+  </header>
+  <div id="connection" role="status" hidden></div>
+  <main id="root"><noscript>Włącz JavaScript, aby zagrać w BlenderPhone.</noscript></main>
+  <dialog id="modal" aria-labelledby="modalHeading"></dialog>
+  <div id="toast" role="alert" hidden></div>
+</body>
+</html>
