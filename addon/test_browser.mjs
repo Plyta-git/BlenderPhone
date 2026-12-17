@@ -19,9 +19,9 @@ try {
     if (line === 'PASS') passed = true
     if (!line.startsWith('PAIR ')) continue
     const result = await page.evaluate(async token => {
-      const {pair} = await import('/src/pair.js')
-      const {createGame} = await import('/src/engine.js')
-      const {decode} = await import('/src/glb.js')
+      const {pair} = await import(new URL('./pair.js', location.href).href)
+      const {createGame} = await import(new URL('./engine.js', location.href).href)
+      const {decode} = await import(new URL('./glb.js', location.href).href)
       const game = createGame()
       game.join('host','Test')
       const start = Date.now()
